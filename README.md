@@ -15,12 +15,6 @@ Computer Engineering Student at K. N. Toosi University of Technology (KNTU)
 
 ### Projects
 
-- **[Persian-TTS-using-Neural-Persian-G2P-module](https://github.com/SoroushSoleimani/Persian-TTS-using-Neural-Persian-G2P-module)**
-  An end-to-end neural Text-to-Speech (TTS) framework for Persian that combines a neural Grapheme-to-Phoneme (G2P) disambiguation module with VITS variational waveform synthesis for high-fidelity Persian speech generation.
-
-- **[g2p-byt5-finetune](https://github.com/SoroushSoleimani/g2p-byt5-finetune)**
-  Implementation, evaluation, and fine-tuning of Google's ByT5 byte-level transformer architecture for Persian Grapheme-to-Phoneme (G2P) conversion, complete with a Kaggle GPU training pipeline.
-
 - **[rag-document-qa](https://github.com/SoroushSoleimani/rag-document-qa)**
   A distributed Retrieval-Augmented Generation (RAG) system built with Django, Celery, Redis, and ChromaDB for asynchronous document ingestion, vector embedding storage, and contextual question-answering.
 
